@@ -10,7 +10,7 @@ public interface DocumentService {
 
     List<Document> getAllbyUserId(Long userId);
 
-    Document create(Document document);
+    Document create(Document document, long id);
 
     Document update(Document document);
 
