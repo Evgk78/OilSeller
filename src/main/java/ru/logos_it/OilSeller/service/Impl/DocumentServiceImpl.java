@@ -19,7 +19,7 @@ public class DocumentServiceImpl implements DocumentService {
     }
 
     @Override
-    public Document create(Document document) {
+    public Document create(Document document, long id) {
         return null;
     }
 
